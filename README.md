@@ -27,7 +27,7 @@ Dado um conjunto de 5.000 vendas fictícias de 2025, com sazonalidade e valores 
 
 ## Participação
 
-**Luis Felipe Carvalho** é o autor e responsável por este projeto de demonstração: definiu o escopo, desenvolveu o código e os testes e documentou o resultado. O desenvolvimento contou com apoio de um assistente de IA (Claude, da Anthropic).
+**Luis Felipe Carvalho** é o autor e responsável por este projeto de demonstração: definiu o escopo, desenvolveu o código e os testes e documentou o resultado.
 
 ## Resultado demonstrável
 
